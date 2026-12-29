@@ -1,0 +1,20 @@
+{
+  "productName": "Study Hub",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "dist/**/*",
+    "src/**/*",
+    "index.html",
+    "package.json"
+  ],
+  "mac": {
+    "target": ["dmg"],
+    "category": "public.app-category.developer-tools"
+  },
+  "win": {
+    "target": ["exe"],
+    "arch": ["x64"]
+  }
+}
